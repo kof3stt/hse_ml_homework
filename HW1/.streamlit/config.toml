@@ -1,0 +1,32 @@
+[server]
+enableStaticServing = true
+maxUploadSize = 10
+
+[theme]
+base = "dark"
+primaryColor = "#D4AB64"
+backgroundColor = "#121820"
+secondaryBackgroundColor = "#1D2631"
+textColor = "#F4F3EE"
+borderColor = "#344150"
+linkColor = "#D4AB64"
+font = "Manrope"
+headingFont = "Manrope"
+baseFontSize = 17
+headingFontSizes = ["42px", "27px", "21px", "18px", "16px", "15px"]
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+metricValueFontSize = "2rem"
+metricValueFontWeight = 600
+baseRadius = "10px"
+buttonRadius = "8px"
+paddingTop = "1.5rem"
+paddingBottom = "3rem"
+dataframeHeaderBackgroundColor = "#263341"
+dataframeHeaderTextColor = "#F4F3EE"
+chartCategoricalColors = ["#D4AB64", "#708C9C", "#B5BDBF", "#859278", "#A38C83"]
+
+[[theme.fontFaces]]
+family = "Manrope"
+url = "app/static/manrope.ttf"
+weight = "200 800"
+style = "normal"

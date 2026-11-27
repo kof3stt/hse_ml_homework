@@ -1,0 +1,168 @@
+.stMain button:is([kind="primary"], [kind="primaryFormSubmit"]),
+.stMain button:is([kind="primary"], [kind="primaryFormSubmit"])
+    :is(p, [data-testid="stIconMaterial"]) {
+    color: #121820;
+}
+
+.stMain button:is([kind="primary"], [kind="primaryFormSubmit"]) p {
+    font-weight: 700;
+}
+
+.st-key-hero_image img {
+    aspect-ratio: 2.3;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.st-key-eda_additional_filters
+    :is([data-testid="stNumberInputStepDown"], [data-testid="stNumberInputStepUp"]) {
+    display: none;
+}
+
+.st-key-result {
+    border-left: 3px solid #D4AB64;
+    padding: 1.25rem;
+    background: #1D2631;
+    border-radius: 10px;
+}
+
+.st-key-manual_torque_pair [data-testid="stHorizontalBlock"] {
+    position: relative;
+    gap: 1.5rem;
+    flex-wrap: nowrap;
+}
+
+.st-key-manual_torque_pair [data-testid="stColumn"] {
+    flex: 1 1 0;
+    min-width: 0;
+    width: auto;
+}
+
+.st-key-manual_torque_pair [data-testid="stHorizontalBlock"]::after {
+    content: "@";
+    position: absolute;
+    left: 50%;
+    bottom: 0.55rem;
+    transform: translateX(-50%);
+    color: #D4AB64;
+    pointer-events: none;
+}
+
+[data-testid="stTopNavLink"],
+[data-testid="stSidebarNavLink"] {
+    --nav-label-size: 18px;
+}
+
+[data-testid="stTopNavLink"] p,
+[data-testid="stSidebarNavLink"] p {
+    font-size: var(--nav-label-size);
+    font-weight: 650;
+    line-height: 1.25;
+    white-space: nowrap;
+}
+
+[data-testid="stTopNavLink"] {
+    gap: 6px;
+    min-height: 34px;
+    display: flex;
+    align-items: center;
+    padding: 4px 8px;
+    box-sizing: border-box;
+    line-height: 1.25;
+}
+
+[data-testid="stTopNavLink"] [data-testid="stMarkdownContainer"] {
+    display: flex;
+    align-items: center;
+}
+
+[data-testid="stTopNavLink"] p {
+    display: block;
+    margin: 0;
+}
+
+[data-testid="stTopNavLink"] [data-testid="stIconMaterial"] {
+    font-size: 17px;
+    line-height: 1;
+}
+
+[data-testid="stSidebarNavLink"] {
+    min-height: 40px;
+}
+
+[data-testid="stCaptionContainer"] p {
+    font-size: 14px;
+}
+
+[data-testid="stWidgetLabel"] p {
+    font-size: 16px;
+}
+
+.stPlotlyChart .modebar-btn path {
+    fill: #587686;
+}
+
+.stPlotlyChart .modebar-btn:hover path,
+.stPlotlyChart .modebar-btn.active path {
+    fill: #121820;
+}
+
+@media (max-width: 520px) {
+    [data-testid="stLayoutWrapper"]:has(> .st-key-correlations_dense) {
+        max-height: 410px;
+        min-height: 0;
+    }
+
+    [data-testid="stLayoutWrapper"]:has(> .st-key-correlations_medium) {
+        max-height: 430px;
+        min-height: 0;
+    }
+
+    :is(.st-key-correlations_dense, .st-key-correlations_medium),
+    :is(.st-key-correlations_dense, .st-key-correlations_medium) .st-key-eda_correlation {
+        height: 100% !important;
+        min-height: 0;
+        max-height: 100%;
+    }
+
+    .st-key-correlations_dense .heatmap-label text {
+        font-size: clamp(7px, 2.1vw, 10px) !important;
+    }
+
+    .st-key-correlations_medium .heatmap-label text {
+        font-size: 12px !important;
+    }
+
+    .st-key-manual_torque_pair
+        :is([data-testid="stNumberInputStepDown"], [data-testid="stNumberInputStepUp"]) {
+        display: none;
+    }
+}
+
+@media (max-width: 1120px) {
+    [data-testid="stTopNavLink"] {
+        --nav-label-size: 16px;
+        padding-inline: 6px;
+    }
+}
+
+@media (max-width: 680px) {
+    .stMain h1 {
+        font-size: 34px;
+    }
+
+    .st-key-home_intro [data-testid="stHorizontalBlock"] {
+        row-gap: 0.5rem;
+    }
+
+    [data-testid="stHeader"] [data-testid="stAppDeployButton"] {
+        display: none;
+    }
+
+    [data-testid="stHeader"] div:has(> [data-testid="stMainMenu"]) {
+        min-width: 0;
+        margin-inline-start: auto;
+    }
+}
+
+

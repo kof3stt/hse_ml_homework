@@ -1,10 +1,49 @@
-# Python-generated files
+# Python
 __pycache__/
-*.py[oc]
+*.py[cod]
+*.egg-info/
 build/
 dist/
 wheels/
-*.egg-info
 
 # Virtual environments
-.venv
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Linters and testing
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Local secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Local development tools
+.tools/
+.playwright/
+.playwright-cli/
+node_modules/
+
+# Temporary application outputs
+/HW1/output/
+/HW1/car_names.csv
+/HW1/car_names_test.csv
+
+# Logs
+*.log

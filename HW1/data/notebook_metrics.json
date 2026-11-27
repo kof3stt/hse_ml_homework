@@ -1,0 +1,99 @@
+{
+  "source": "AI_HW1_Regression_with_inference_pro.ipynb",
+  "precision": "R², MSE, business metrics and Ridge alphas from saved notebook outputs. RMSE is calculated from the displayed MSE.",
+  "models": [
+    {
+      "model": "Линейная регрессия",
+      "r2_train": 0.6031,
+      "mse_train": 113773136652.0241,
+      "rmse_train": 337302.73739183333,
+      "r2_test": 0.6,
+      "mse_test": 229951775395.9399,
+      "rmse_test": 479532.872070247,
+      "within_10_percent_train": 0.224658,
+      "within_10_percent_test": 0.249,
+      "custom_minus5_plus15_train": 0.215068,
+      "custom_minus5_plus15_test": 0.227
+    },
+    {
+      "model": "Линейная регрессия + стандартизация признаков",
+      "r2_train": 0.6031,
+      "mse_train": 113773136652.0239,
+      "rmse_train": 337302.73739183304,
+      "r2_test": 0.6,
+      "mse_test": 229951775395.9404,
+      "rmse_test": 479532.87207024754,
+      "within_10_percent_train": 0.224658,
+      "within_10_percent_test": 0.249,
+      "custom_minus5_plus15_train": 0.215068,
+      "custom_minus5_plus15_test": 0.227
+    },
+    {
+      "model": "Линейная регрессия с L1-регуляризацией",
+      "r2_train": 0.6031,
+      "mse_train": 113773136666.275,
+      "rmse_train": 337302.7374129582,
+      "r2_test": 0.6,
+      "mse_test": 229952498862.834,
+      "rmse_test": 479533.62641511805,
+      "within_10_percent_train": 0.224658,
+      "within_10_percent_test": 0.249,
+      "custom_minus5_plus15_train": 0.215068,
+      "custom_minus5_plus15_test": 0.227
+    },
+    {
+      "model": "Линейная регрессия с L1-регуляризацией + подбор гиперпараметров",
+      "r2_train": 0.5918,
+      "mse_train": 117006177002.5979,
+      "rmse_train": 342061.6567266754,
+      "r2_test": 0.5649,
+      "mse_test": 250099956028.3853,
+      "rmse_test": 500099.94603917457,
+      "within_10_percent_train": 0.233904,
+      "within_10_percent_test": 0.252,
+      "custom_minus5_plus15_train": 0.216267,
+      "custom_minus5_plus15_test": 0.233
+    },
+    {
+      "model": "Линейная регрессия с ElasticNet-регуляризацией",
+      "r2_train": 0.5985,
+      "mse_train": 115073808016.8929,
+      "rmse_train": 339225.30568472174,
+      "r2_test": 0.5799,
+      "mse_test": 241471490448.2666,
+      "rmse_test": 491397.48722217395,
+      "within_10_percent_train": 0.228767,
+      "within_10_percent_test": 0.25,
+      "custom_minus5_plus15_train": 0.215582,
+      "custom_minus5_plus15_test": 0.233
+    },
+    {
+      "model": "Гребневая регрессия + категориальные признаки",
+      "r2_train": 0.9058,
+      "mse_train": 26998977068.363,
+      "rmse_train": 164313.6545402207,
+      "r2_test": 0.9219,
+      "mse_test": 44892962759.6514,
+      "rmse_test": 211879.5949582012,
+      "within_10_percent_train": 0.348973,
+      "within_10_percent_test": 0.361,
+      "custom_minus5_plus15_train": 0.332877,
+      "custom_minus5_plus15_test": 0.344,
+      "alpha": 0.31992671377973847
+    },
+    {
+      "model": "Гребневая регрессия + Feature Engineering",
+      "r2_train": 0.9123,
+      "mse_train": 25141394306.2966,
+      "rmse_train": 158560.38063241588,
+      "r2_test": 0.9241,
+      "mse_test": 43617076089.6979,
+      "rmse_test": 208847.01599423896,
+      "within_10_percent_train": 0.34726,
+      "within_10_percent_test": 0.363,
+      "custom_minus5_plus15_train": 0.327911,
+      "custom_minus5_plus15_test": 0.339,
+      "alpha": 0.31992671377973847
+    }
+  ]
+}
